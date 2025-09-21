@@ -1,0 +1,18 @@
+---
+title: Routing
+category: Building Your Application
+slug: Routing
+---
+
+<script>
+  import { Root as Code, CopyButton } from '$lib/components/ui/code';
+</script>
+
+# Routing
+
+This page demonstrates a category page rendered through mdsvex.
+
+<Code lang="typescript" code={`// example code
+export function hello() { return 'world'; }`}>
+  <CopyButton />
+</Code>

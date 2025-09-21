@@ -1,0 +1,10 @@
+---
+# Frontmatter is optional; you can put mdsvex content directly.
+---
+
+# Getting Started (1.0.1)
+
+This is the main page for version 1.0.1.
+
+- Use the sidebar to navigate categories.
+- Titles and URLs can be overridden via frontmatter (title, slug, category).

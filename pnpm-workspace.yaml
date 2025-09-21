@@ -2,6 +2,7 @@ packages:
   - "apps/docs"
   - "apps/web"
   - "apps/api"
+  - "packages/ui"
   - "packages/eslint-config"
   - "packages/typescript-config"
   - "packages/ui"

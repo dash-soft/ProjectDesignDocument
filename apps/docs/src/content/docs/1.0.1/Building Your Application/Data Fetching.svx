@@ -1,0 +1,9 @@
+---
+title: Data Fetching lol
+category: Building Your Application
+slug: Data Fetching
+---
+
+# Data Fetching
+
+Content coming soon.
